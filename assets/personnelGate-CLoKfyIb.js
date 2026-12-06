@@ -1,1 +1,0 @@
-import{t as e}from"./org-CeLLyJXb.js";import{Rn as t,jn as n}from"./useDirectors-Jgci1MMi.js";function r(){let r=n();return e.features.personnel?r?t(r)?`open`:`blocked`:`wait`:`blocked`}export{r as t};
