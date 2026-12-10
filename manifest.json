@@ -3,7 +3,7 @@
   "short_name": "AISO",
   "description": "Schedule, music and updates for the Atlanta International Symphony Orchestra.",
   "id": "/",
-  "start_url": "/",
+  "start_url": "/director",
   "scope": "/",
   "display": "standalone",
   "display_override": [
