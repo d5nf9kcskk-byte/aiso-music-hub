@@ -1,6 +1,6 @@
 {
   "name": "AISO Hub",
-  "short_name": "AISO",
+  "short_name": "AISO Hub",
   "description": "Schedule, music and updates for the Atlanta International Symphony Orchestra.",
   "id": "/",
   "start_url": "/director",
@@ -10,7 +10,7 @@
     "standalone",
     "minimal-ui"
   ],
-  "background_color": "#f6f7f9",
+  "background_color": "#0B1830",
   "theme_color": "#0B1830",
   "orientation": "any",
   "lang": "en",
@@ -52,8 +52,8 @@
   ],
   "shortcuts": [
     {
-      "name": "Calendar",
-      "url": "/calendar",
+      "name": "My page",
+      "url": "/director",
       "icons": [
         {
           "src": "/aiso-icon-192.png",
@@ -63,8 +63,8 @@
       ]
     },
     {
-      "name": "Music",
-      "url": "/repertoire",
+      "name": "Calendar",
+      "url": "/calendar",
       "icons": [
         {
           "src": "/aiso-icon-192.png",

@@ -1,1 +1,0 @@
-import{t as e}from"./org-BPAOAanh.js";function t(e){return`/seating/${e}`}function n(n){return`${e.publicUrl.replace(/\/$/,``)}${t(n)}`}export{n,t};
