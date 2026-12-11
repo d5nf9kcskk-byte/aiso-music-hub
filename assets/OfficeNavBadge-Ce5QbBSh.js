@@ -1,1 +1,0 @@
-import{Zn as e}from"./index-MJBPG_Sj.js";import{o as t,p as n}from"./useOffice-B1hMVCtA.js";var r=e();function i({extra:e=0}){let{threads:i}=t(),a=i.filter(n).length+e;return a>0?(0,r.jsx)(`span`,{className:`dir-nav-badge`,children:a}):null}export{i as default};
