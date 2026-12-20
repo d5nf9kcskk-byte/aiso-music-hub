@@ -1,0 +1,1 @@
+import{t as e}from"./org-BC1rNf7P.js";function t(e){return`/seating/${e}`}function n(n){return`${e.publicUrl.replace(/\/$/,``)}${t(n)}`}export{n,t};
