@@ -1,0 +1,1 @@
+import{t as e}from"./org-Cm6ZGO9s.js";function t(e){return`/seating/${e}`}function n(n){return`${e.publicUrl.replace(/\/$/,``)}${t(n)}`}export{n,t};
