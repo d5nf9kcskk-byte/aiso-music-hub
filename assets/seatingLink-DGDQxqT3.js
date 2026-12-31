@@ -1,0 +1,1 @@
+import{t as e}from"./org-Cdtf0N-Q.js";function t(e){return`/seating/${e}`}function n(n){return`${e.publicUrl.replace(/\/$/,``)}${t(n)}`}export{n,t};
