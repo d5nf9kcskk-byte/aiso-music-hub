@@ -1,0 +1,1 @@
+var e=new WeakSet;function t(t){e.has(t)||t.cleanup()}export{t as n,e as t};
