@@ -1,0 +1,1 @@
+import{Ia as e}from"./index-B8nOdqh5.js";import{M as t}from"./AuthGate-BN_SiO4g.js";import{l as n}from"./useOffice-BS24bc00.js";var r=e();function i({extra:e=0}){let{threads:i}=n(),a=i.filter(t).length+e;return a>0?(0,r.jsx)(`span`,{className:`dir-nav-badge`,children:a}):null}export{i as default};
