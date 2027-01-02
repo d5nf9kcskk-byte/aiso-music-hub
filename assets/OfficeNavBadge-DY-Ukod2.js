@@ -1,1 +1,0 @@
-import{ui as e}from"./index-CSswXTok.js";import{P as t}from"./AuthGate-Ch0XoqkJ.js";import{l as n}from"./useOffice-Ca6n7riP.js";var r=e();function i({extra:e=0}){let{threads:i}=n(),a=i.filter(t).length+e;return a>0?(0,r.jsx)(`span`,{className:`dir-nav-badge`,children:a}):null}export{i as default};
