@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-QTnfLwEv.js";import{t}from"./react-CZI7_Jkm.js";import{Y as n}from"./AuthGate-ZAHHn4pr.js";var r=e(t(),1);function i(e){let t=(0,r.useEffectEvent)(e);(0,r.useEffect)(()=>{let e=()=>t();return window.addEventListener(n,e),()=>window.removeEventListener(n,e)},[])}export{i as t};
