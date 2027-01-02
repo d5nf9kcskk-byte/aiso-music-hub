@@ -1,1 +1,0 @@
-var e=e=>{(e.metaKey||e.ctrlKey)&&e.key.toLowerCase()===`z`&&e.target.closest(`input, textarea`)&&e.stopPropagation()};export{e as t};
