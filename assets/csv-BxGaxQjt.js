@@ -1,0 +1,1 @@
+var e=/^[=+\-@\t\r]/;function t(t){let n=t==null?``:String(t),r=e.test(n)?`'${n}`:n;return/[",\n\r]/.test(r)?`"${r.replace(/"/g,`""`)}"`:r}var n=/^-?\d+(\.\d+)?$/;function r(e){let r=e==null?``:String(e);return n.test(r)?r:t(r)}export{r as n,t};
